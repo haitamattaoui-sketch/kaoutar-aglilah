@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="كوثر أكليليح — دكتورة في القانون الخاص، القانون الجنائي للأعمال. بحث علمي وتدريس جامعي.">
+<title>كوثر أكليليح | دكتورة في القانون الخاص</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+:root{--navy:#000000;--accent:#0F6E6E;--accent-soft:#E4F2F2;--accent-light:#74D2D2;--ivory:#F5F1E8;--ink:#202b3b;--muted:#667386;--line:#e5e9ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#f7f8fa;color:var(--ink);font-family:'Noto Naskh Arabic',serif;font-size:16px;line-height:1.9}
+a{text-decoration:none;color:inherit}button{font:inherit}
+.container{width:min(1120px,calc(100% - 40px));margin:auto}
+.topbar{position:sticky;top:0;z-index:30;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid #14243a12}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--navy);font-family:'Noto Sans Arabic',sans-serif;font-weight:800;font-size:15px}
+.brand-mark{width:38px;height:38px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:16px;font-family:'Amiri',serif}
+.navlinks{display:flex;gap:19px;align-items:center;font-size:13.5px;color:#526074;font-weight:600;font-family:'Noto Sans Arabic',sans-serif}
+.navlinks a:hover{color:var(--accent)}
+.lang-switch{display:flex;gap:4px;padding:4px;background:#eef1f5;border-radius:99px;font-family:'Noto Sans Arabic',sans-serif}
+.lang-switch a{padding:6px 12px;border-radius:99px;font-size:12.5px;font-weight:700;color:#64748b}
+.lang-switch a.active{background:var(--navy);color:#fff}
+.hero{background:var(--navy);color:#fff;padding:46px 0 62px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff17;border-radius:50%;right:-160px;top:-260px}
+.hero-inner{position:relative;z-index:1;display:block;max-width:760px;text-align:center}
+.portrait{margin:0 auto 26px;width:210px;height:248px;border-radius:22px;border:5px solid #ffffff;border-radius:20px;box-shadow:0 16px 42px rgba(0,0,0,.5);object-fit:cover;object-position:center 18%;display:block}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;margin:0 0 12px;justify-content:center;color:var(--accent-light);font-size:11px;font-weight:800;letter-spacing:.06em;font-family:'Noto Sans Arabic',sans-serif}
+.eyebrow:before{content:"";width:24px;height:2px;background:var(--accent)}
+h1{font-family:'Amiri',serif;font-size:clamp(36px,5vw,56px);line-height:1.2;margin:0 0 10px;letter-spacing:0}
+.role{font-size:clamp(17px,2.4vw,22px);font-weight:700;color:#8FDCDC;margin:0 0 10px;font-family:'Noto Sans Arabic',sans-serif}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:17px 0 20px;justify-content:center}
+.hero-meta span{border:1px solid #ffffff30;background:#ffffff0b;padding:6px 11px;border-radius:99px;font-size:12px;color:#e3e9f0;font-family:'Noto Sans Arabic',sans-serif}
+.intro{max-width:640px;color:#d6deea;margin:0 auto 24px;font-size:15.5px}
+.cta{display:inline-flex;background:var(--accent);color:#fff;padding:12px 20px;border-radius:10px;font-weight:700;font-size:14px;font-family:'Noto Sans Arabic',sans-serif}
+.section{padding:72px 0}
+.section-heading{text-align:center;margin-bottom:34px}
+.kicker{color:var(--accent);letter-spacing:.08em;font-size:11px;font-weight:800;font-family:'Noto Sans Arabic',sans-serif}
+.section-heading h2{font-family:'Amiri',serif;font-size:clamp(25px,3vw,34px);line-height:1.35;color:var(--navy);margin:6px 0 8px}
+.section-heading p{margin:0;color:var(--muted);font-size:14px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:27px;box-shadow:0 7px 22px #14243a08}
+.panel h3{color:var(--navy);margin:0 0 12px;font-size:18px}
+.panel p{color:var(--muted);margin:0}
+.experience-card{background:#f7f8fa;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.experience-card strong{display:block;color:var(--navy);font-size:clamp(30px,4vw,42px);line-height:1.1;margin-bottom:9px;font-family:'Amiri',serif}
+.experience-card span{font-size:13px;color:var(--muted)}
+.timeline{max-width:850px;margin:auto;display:grid;gap:14px}
+.timeline-item{display:grid;grid-template-columns:122px 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px 22px}
+.year{color:var(--accent);font-weight:800;font-size:17px;font-family:'Noto Sans Arabic',sans-serif;white-space:nowrap}
+.timeline-item h3{margin:0 0 4px;color:var(--navy);font-size:16.5px}
+.timeline-item p{margin:0;color:var(--muted);font-size:13.5px}
+.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.field-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}
+.field-card h3{margin:0 0 7px;color:var(--navy);font-size:16.5px}
+.field-card p{margin:0;color:var(--muted);font-size:13.5px}
+.program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.program-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 5px 18px #14243a08}
+.program-card .num{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;margin-bottom:14px;font-family:'Noto Sans Arabic',sans-serif;font-size:13px}
+.program-card h3{font-size:15.5px;line-height:1.6;color:var(--navy);margin:0 0 7px}
+.program-card p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
+.gallery-shell{background:var(--ivory);border:1px solid #E2ECEC;border-radius:22px;padding:42px}
+.ph{color:#a9a294}
+.ph-block{border:1px dashed #CFE3E3;border-radius:10px;padding:14px 16px;color:#a9a294;font-size:13.5px;background:#fdfbf6}
+.lang-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.lang-row:last-child{border-bottom:0}
+.lang-row .lvl{color:var(--accent);font-size:13px;font-family:'Noto Sans Arabic',sans-serif}
+footer{background:var(--navy);color:#c2ccd8;padding:24px 0;text-align:center;font-size:12.5px}
+@media(max-width:820px){.navlinks{display:none}.program-grid,.field-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.container{width:calc(100% - 30px)}.hero{padding:34px 0 46px}.portrait{width:155px;height:185px}.hero-meta{justify-content:center}.section{padding:54px 0}.gallery-shell{padding:25px 16px}.timeline-item{grid-template-columns:1fr;gap:4px;padding:17px}}
+
+</style>
+<style>
+:root{--navy:#000000;--accent:#0F6E6E;--accent-soft:#E4F2F2;--accent-light:#74D2D2;--ivory:#F5F1E8;--ink:#202b3b;--muted:#667386;--line:#e5e9ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#f7f8fa;color:var(--ink);font-family:'Noto Naskh Arabic',serif;font-size:16px;line-height:1.9}
+a{text-decoration:none;color:inherit}button{font:inherit}
+.container{width:min(1120px,calc(100% - 40px));margin:auto}
+.topbar{position:sticky;top:0;z-index:30;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid #14243a12}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--navy);font-family:'Noto Sans Arabic',sans-serif;font-weight:800;font-size:15px}
+.brand-mark{width:38px;height:38px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:16px;font-family:'Amiri',serif}
+.navlinks{display:flex;gap:19px;align-items:center;font-size:13.5px;color:#526074;font-weight:600;font-family:'Noto Sans Arabic',sans-serif}
+.navlinks a:hover{color:var(--accent)}
+.lang-switch{display:flex;gap:4px;padding:4px;background:#eef1f5;border-radius:99px;font-family:'Noto Sans Arabic',sans-serif}
+.lang-switch a{padding:6px 12px;border-radius:99px;font-size:12.5px;font-weight:700;color:#64748b}
+.lang-switch a.active{background:var(--navy);color:#fff}
+.hero{background:var(--navy);color:#fff;padding:46px 0 62px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff17;border-radius:50%;right:-160px;top:-260px}
+.hero-inner{position:relative;z-index:1;display:block;max-width:760px;text-align:center}
+.portrait{margin:0 auto 26px;width:210px;height:248px;border-radius:22px;border:5px solid #ffffff;border-radius:20px;box-shadow:0 16px 42px rgba(0,0,0,.5);object-fit:cover;object-position:center 18%;display:block}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;margin:0 0 12px;justify-content:center;color:var(--accent-light);font-size:11px;font-weight:800;letter-spacing:.06em;font-family:'Noto Sans Arabic',sans-serif}
+.eyebrow:before{content:"";width:24px;height:2px;background:var(--accent)}
+h1{font-family:'Amiri',serif;font-size:clamp(36px,5vw,56px);line-height:1.2;margin:0 0 10px;letter-spacing:0}
+.role{font-size:clamp(17px,2.4vw,22px);font-weight:700;color:#8FDCDC;margin:0 0 10px;font-family:'Noto Sans Arabic',sans-serif}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:17px 0 20px;justify-content:center}
+.hero-meta span{border:1px solid #ffffff30;background:#ffffff0b;padding:6px 11px;border-radius:99px;font-size:12px;color:#e3e9f0;font-family:'Noto Sans Arabic',sans-serif}
+.intro{max-width:640px;color:#d6deea;margin:0 auto 24px;font-size:15.5px}
+.cta{display:inline-flex;background:var(--accent);color:#fff;padding:12px 20px;border-radius:10px;font-weight:700;font-size:14px;font-family:'Noto Sans Arabic',sans-serif}
+.section{padding:72px 0}
+.section-heading{text-align:center;margin-bottom:34px}
+.kicker{color:var(--accent);letter-spacing:.08em;font-size:11px;font-weight:800;font-family:'Noto Sans Arabic',sans-serif}
+.section-heading h2{font-family:'Amiri',serif;font-size:clamp(25px,3vw,34px);line-height:1.35;color:var(--navy);margin:6px 0 8px}
+.section-heading p{margin:0;color:var(--muted);font-size:14px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:27px;box-shadow:0 7px 22px #14243a08}
+.panel h3{color:var(--navy);margin:0 0 12px;font-size:18px}
+.panel p{color:var(--muted);margin:0}
+.experience-card{background:#f7f8fa;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.experience-card strong{display:block;color:var(--navy);font-size:clamp(30px,4vw,42px);line-height:1.1;margin-bottom:9px;font-family:'Amiri',serif}
+.experience-card span{font-size:13px;color:var(--muted)}
+.timeline{max-width:850px;margin:auto;display:grid;gap:14px}
+.timeline-item{display:grid;grid-template-columns:122px 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px 22px}
+.year{color:var(--accent);font-weight:800;font-size:17px;font-family:'Noto Sans Arabic',sans-serif;white-space:nowrap}
+.timeline-item h3{margin:0 0 4px;color:var(--navy);font-size:16.5px}
+.timeline-item p{margin:0;color:var(--muted);font-size:13.5px}
+.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.field-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}
+.field-card h3{margin:0 0 7px;color:var(--navy);font-size:16.5px}
+.field-card p{margin:0;color:var(--muted);font-size:13.5px}
+.program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.program-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 5px 18px #14243a08}
+.program-card .num{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;margin-bottom:14px;font-family:'Noto Sans Arabic',sans-serif;font-size:13px}
+.program-card h3{font-size:15.5px;line-height:1.6;color:var(--navy);margin:0 0 7px}
+.program-card p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
+.gallery-shell{background:var(--ivory);border:1px solid #E2ECEC;border-radius:22px;padding:42px}
+.ph{color:#a9a294}
+.ph-block{border:1px dashed #CFE3E3;border-radius:10px;padding:14px 16px;color:#a9a294;font-size:13.5px;background:#fdfbf6}
+.lang-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.lang-row:last-child{border-bottom:0}
+.lang-row .lvl{color:var(--accent);font-size:13px;font-family:'Noto Sans Arabic',sans-serif}
+footer{background:var(--navy);color:#c2ccd8;padding:24px 0;text-align:center;font-size:12.5px}
+@media(max-width:820px){.navlinks{display:none}.program-grid,.field-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.container{width:calc(100% - 30px)}.hero{padding:34px 0 46px}.portrait{width:155px;height:185px}.hero-meta{justify-content:center}.section{padding:54px 0}.gallery-shell{padding:25px 16px}.timeline-item{grid-template-columns:1fr;gap:4px;padding:17px}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container nav">
+    <div class="brand"><span class="brand-mark">ك أ</span><span>كوثر أكليليح</span></div>
+    <nav class="navlinks"><a href="#about">نبذة</a><a href="#research">البحث</a><a href="#formation">التكوين</a><a href="#teaching">التدريس</a><a href="#talks">المداخلات</a><a href="#contact">التواصل</a></nav>
+    <div class="lang-switch"><a class="active" href="./">عربي</a><a class="" href="fr/">فرنسي</a></div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container hero-inner">
+    <img class="portrait" src="photo.jpg" alt="كوثر أكليليح">
+    <span class="eyebrow">القانون الخاص · القانون الجنائي للأعمال</span>
+    <h1>كوثر أكليليح</h1>
+    <p class="role">دكتورة في القانون الخاص</p>
+    <div class="hero-meta"><span>بحث علمي</span><span>تدريس جامعي</span><span>قانون الأعمال</span></div>
+    <p class="intro"><span class="ph">— جملة التقدّم: منصب أستاذ باحث، التخصص، والاستعداد للتنقل —</span></p>
+    <a class="cta" href="cv.pdf">تحميل السيرة الذاتية</a>
+  </div>
+</header>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <div class="kicker">تقديم</div>
+      <h2>المسار والتخصص</h2>
+      <p>باحثة في القانون الخاص، والقانون الجنائي للأعمال على وجه الخصوص.</p>
+    </div>
+    <div class="about-grid">
+      <div class="panel">
+        <h3>نبذة</h3>
+        <p><span class="ph">— تُملأ لاحقاً: أربعة أو خمسة سطور عن المسار ومحور البحث —</span></p>
+      </div>
+      <div class="panel experience-card">
+        <strong>2025</strong>
+        <span>سنة الحصول على الدكتوراه في القانون الخاص</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="research">
+  <div class="container">
+    <div class="section-heading">
+      <div class="kicker">البحث العلمي</div>
+      <h2>الأطروحة والمنشورات ومحاور البحث</h2>
+      <p>موضوع الأطروحة، المنشورات، ومحاور البحث.</p>
+    </div>
+    <div class="field-grid">
+      <div class="field-card">
+        <h3>الأطروحة</h3>
+        <p class="ph-block">— العنوان، المشرف، تاريخ المناقشة، وأعضاء اللجنة —</p>
+      </div>
+      <div class="field-card">
+        <h3>المنشورات</h3>
+        <p class="ph-block">— المقالات المنشورة والمقبولة، ثم قيد الإنجاز —</p>
+      </div>
+      <div class="field-card" style="grid-column:1/-1">
+        <h3>محاور البحث</h3>
+        <p class="ph-block">— المحاور التي تعمل عليها بعد الأطروحة —</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="formation" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="container">
+    <div class="section-heading">
+      <div class="kicker">مرجع أكاديمي</div>
+      <h2>الشهادات والتكوين</h2>
+      <p>المسار الجامعي حتى الدكتوراه.</p>
+    </div>
+    <div class="timeline"><div class="timeline-item"><div class="year">2025</div><div><h3>دكتوراه في القانون الخاص</h3><p>تخصص القانون الجنائي للأعمال</p></div></div><div class="timeline-item"><div class="year">2020</div><div><h3>ماستر في القانون المدني والأعمال</h3><p>كلية العلوم القانونية والاقتصادية والاجتماعية</p></div></div><div class="timeline-item"><div class="year">2018</div><div><h3>إجازة في القانون الخاص</h3><p></p></div></div></div>
+  </div>
+</section>
+
+<section class="section" id="teaching" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="container">
+    <div class="section-heading">
+      <div class="kicker">التدريس الجامعي</div>
+      <h2>الوحدات المدرَّسة</h2>
+      <p>المشاركة في التأطير والتدريس.</p>
+    </div>
+    <div class="timeline"><div class="timeline-item"><div class="year">2025-2026</div><div><h3>وحدة «الوسائل البديلة لتسوية المنازعات»</h3><p>السداسي السادس، مسلك القانون الخاص</p></div></div></div>
+  </div>
+</section>
+
+<section class="section" id="talks">
+  <div class="container">
+    <div class="section-heading">
+      <div class="kicker">المداخلات</div>
+      <h2>المداخلات والندوات</h2>
+      <p>مداخلات علمية وورشات ومائدات مستديرة.</p>
+    </div>
+    <div class="program-grid"><div class="program-card"><div class="num">01</div><p>«تجليات العدالة الجنائية البديلة في مجال الأعمال: من الزجر إلى الإدماج — قراءة على ضوء القانون رقم 43.22»، الملتقى الوطني الثاني لطلبة الدكتوراه في القانون، كلية العلوم القانونية والاقتصادية والاجتماعية بطنجة، 17 — 18 أبريل 2026.</p></div><div class="program-card"><div class="num">02</div><p>«من النص إلى الممارسة: حدود تدخل الفاعلين القضائيين في ضمان العدالة الجنائية الجديدة»، ورشة نادي الطلبة الدكاترة في القانون، 18 دجنبر 2025.</p></div><div class="program-card"><div class="num">03</div><p>مائدة مستديرة حول مضامين مدونة الأسرة، مركز استراتيجيات الشباب، الرباط، 23 دجنبر 2023.</p></div><div class="program-card"><div class="num">04</div><p>ملتقى حوارات الشباب حول قضايا الاجتماع السياسي، مركز تكامل للدراسات والأبحاث، مراكش، 1 — 3 أكتوبر 2021.</p></div></div>
+  </div>
+</section>
+
+<section class="section" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="container">
+    <div class="section-heading">
+      <div class="kicker">المهام</div>
+      <h2>المهام واللجان</h2>
+      <p>المشاركة في التنظيم والتأطير العلمي.</p>
+    </div>
+    <div class="field-grid"><div class="field-card"><p>عضو اللجنة التنظيمية للندوة الوطنية «الرقمنة والاستثمار»، الملتقى الوطني الأول لطلبة الدكتوراه في القانون، 2 — 3 ماي 2025.</p></div><div class="field-card"><p>عضو اللجنة التنظيمية للمحاكمة الصورية الوطنية، الدورة الثالثة، كلية العلوم القانونية والاقتصادية والاجتماعية بطنجة، 26 يونيو 2025.</p></div><div class="field-card"><p>المشاركة في الندوة الافتتاحية لنادي الطلبة الدكاترة في القانون، 4 أبريل 2024.</p></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <div class="kicker">الكفاءات</div>
+      <h2>المهارات واللغات</h2>
+    </div>
+    <div class="field-grid">
+      <div class="field-card"><h3>المهارات</h3><p>Microsoft Office: Word، Excel، PowerPoint · إعداد الوثائق والعروض والتقارير · تحرير النصوص الأكاديمية وفق المعايير الجامعية.</p></div>
+      <div class="field-card"><h3>اللغات</h3><div class="lang-row"><span>العربية</span><span class="lvl"><span class="ph">— المستوى —</span></span></div><div class="lang-row"><span>الفرنسية</span><span class="lvl"><span class="ph">— المستوى —</span></span></div><div class="lang-row"><span>الإنجليزية</span><span class="lvl"><span class="ph">— المستوى —</span></span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="gallery-shell">
+      <div class="section-heading" style="margin-bottom:24px">
+        <div class="kicker">التواصل</div>
+        <h2>للتواصل والملف العلمي</h2>
+        <p>البريد الإلكتروني : <a href="mailto:aglilah.kaoutar@gmail.com" style="color:var(--accent)">aglilah.kaoutar@gmail.com</a> · طنجة، المغرب</p>
+      </div>
+      <div class="field-grid"><div class="field-card"><h3>ORCID</h3><p><span class="ph">— يُضاف —</span></p></div><div class="field-card"><h3>Google Scholar</h3><p><span class="ph">— يُضاف —</span></p></div></div>
+      <p style="text-align:center;margin:24px 0 0"><a class="cta" href="cv.pdf">تحميل السيرة الذاتية</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>كوثر أكليليح · دكتورة في القانون الخاص · طنجة، المغرب</footer>
+
+</body>
+</html>
